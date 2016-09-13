@@ -2,8 +2,9 @@
 
 Source: [WordPress.org](https://developer.wordpress.org/reference/functions/get_bloginfo/)
 ***
-$show: (optional) Site info to retrieve. Default: _site_name_
-$filter: (optional) How to filter what is retrieved. Default: _raw_
+**$show**: (optional) Site info to retrieve. Default: _site_name_
+
+**$filter**: (optional) How to filter what is retrieved. Default: _raw_
 
 Description:
 Information that can be retrieved:
